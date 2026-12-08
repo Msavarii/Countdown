@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+data/
+data-backup-*/
+*.db
+*.zip
+__pycache__/
+*.pyc
+.venv/
+README.md
