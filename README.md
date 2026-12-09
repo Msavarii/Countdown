@@ -1,4 +1,8 @@
-# Countdown
+<p align="center">
+  <img src="app/static/logo.svg" alt="Countdown logo" width="120">
+</p>
+
+<h1 align="center">Countdown</h1>
 
 A clean, light-themed, self-hosted, single-user web app that tracks past, present and future events using Gregorian dates. Events live in categories, and each event card shows a live day counter (`12 days left`, `Today`, `7 days ago`).
 
