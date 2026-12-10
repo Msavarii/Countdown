@@ -90,7 +90,6 @@ The database lives in the `./data` bind mount, so rebuilding is safe. Avoid `doc
 ## Customizing
 
 - Shading strength: `MAX_LIGHT` at the top of `app/static/app.js`
-- Logo and favicon: replace `app/static/logo.svg`
 
 ## Project layout
 
