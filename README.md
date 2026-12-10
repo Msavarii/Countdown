@@ -18,6 +18,20 @@ A clean, light-themed, self-hosted, single-user web app that tracks past, presen
 - Sequential shading: the latest event shows the category's full color and earlier events get progressively lighter
 - Tap an event (or a category's menu button) for an Edit / Delete sheet
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/DesktopView.png" alt="Countdown desktop view" width="800">
+</p>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/Home.png" alt="Categories home page" width="240"><br><sub>Categories</sub></td>
+    <td align="center"><img src="docs/screenshots/CategoryPage.PNG" alt="Category events page" width="240"><br><sub>Events</sub></td>
+    <td align="center"><img src="docs/screenshots/AddEvent.PNG" alt="Add event form" width="240"><br><sub>Add event</sub></td>
+  </tr>
+</table>
+
 ## Quick start (Docker)
 
 ```bash
